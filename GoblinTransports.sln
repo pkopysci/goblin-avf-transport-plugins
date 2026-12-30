@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CiscoCableBoxes", "CiscoCableBoxes\CiscoCableBoxes.csproj", "{D8DFD0DF-4EEC-498A-B1A0-493B65760EAA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DenonBlurayPlayers", "DenonBlurayPlayers\DenonBlurayPlayers.csproj", "{757FD02A-16C0-447F-B0DB-3FD20922179D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DirecTVCableBox", "DirecTVCableBox\DirecTVCableBox.csproj", "{3E4B9931-EB40-470E-88F6-54886DBC1946}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IViewCableBox", "IViewCableBox\IViewCableBox.csproj", "{A0600852-3B75-46B1-BECA-5A8303DE4587}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScientificAtlantaCableBoxes", "ScientificAtlantaCableBoxes\ScientificAtlantaCableBoxes.csproj", "{848D964E-0919-4E31-ABE0-CF9E51F1C2AA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D8DFD0DF-4EEC-498A-B1A0-493B65760EAA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8DFD0DF-4EEC-498A-B1A0-493B65760EAA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8DFD0DF-4EEC-498A-B1A0-493B65760EAA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8DFD0DF-4EEC-498A-B1A0-493B65760EAA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{757FD02A-16C0-447F-B0DB-3FD20922179D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{757FD02A-16C0-447F-B0DB-3FD20922179D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{757FD02A-16C0-447F-B0DB-3FD20922179D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{757FD02A-16C0-447F-B0DB-3FD20922179D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3E4B9931-EB40-470E-88F6-54886DBC1946}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E4B9931-EB40-470E-88F6-54886DBC1946}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E4B9931-EB40-470E-88F6-54886DBC1946}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E4B9931-EB40-470E-88F6-54886DBC1946}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A0600852-3B75-46B1-BECA-5A8303DE4587}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0600852-3B75-46B1-BECA-5A8303DE4587}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0600852-3B75-46B1-BECA-5A8303DE4587}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A0600852-3B75-46B1-BECA-5A8303DE4587}.Release|Any CPU.Build.0 = Release|Any CPU
+		{848D964E-0919-4E31-ABE0-CF9E51F1C2AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{848D964E-0919-4E31-ABE0-CF9E51F1C2AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{848D964E-0919-4E31-ABE0-CF9E51F1C2AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{848D964E-0919-4E31-ABE0-CF9E51F1C2AA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
